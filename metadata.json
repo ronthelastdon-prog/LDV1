@@ -1,0 +1,6 @@
+{
+  "name": "Last Don",
+  "description": "High-latency clean-responsive ICT H1 liquidity sweep event-detection and surveillance terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
